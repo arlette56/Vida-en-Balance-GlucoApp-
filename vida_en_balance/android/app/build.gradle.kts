@@ -1,3 +1,13 @@
+import java.util.Properties
+import java.io.FileInputStream
+
+// Datos del keystore de release (archivo android/key.properties, NO se sube a GitHub)
+val keystoreProperties = Properties()
+val keystorePropertiesFile = rootProject.file("key.properties")
+if (keystorePropertiesFile.exists()) {
+    keystoreProperties.load(FileInputStream(keystorePropertiesFile))
+}
+
 plugins {
     id("com.android.application")
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
@@ -17,8 +27,8 @@ android {
     }
 
     defaultConfig {
-        // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "com.example.vida_en_balance"
+        // ID único de la app (en Google Play no se puede cambiar después de publicarla)
+        applicationId = "com.vidaenbalance.glucoapp"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = 24 // Android 7.0 o más nuevo
@@ -31,11 +41,26 @@ android {
         versionName = flutter.versionName
     }
 
+    signingConfigs {
+        create("release") {
+            if (keystorePropertiesFile.exists()) {
+                keyAlias = keystoreProperties["keyAlias"] as String
+                keyPassword = keystoreProperties["keyPassword"] as String
+                storeFile = file(keystoreProperties["storeFile"] as String)
+                storePassword = keystoreProperties["storePassword"] as String
+            }
+        }
+    }
+
     buildTypes {
         release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
-            signingConfig = signingConfigs.getByName("debug")
+            // Firma de release con el keystore propio (ya NO con la llave de debug).
+            // Si falta key.properties, solo falla al compilar en release; flutter run (debug) sigue funcionando.
+            val pideRelease = gradle.startParameter.taskNames.any { it.contains("Release", ignoreCase = true) }
+            if (pideRelease && !keystorePropertiesFile.exists()) {
+                throw GradleException("Falta android/key.properties: crea tu keystore antes de compilar en release.")
+            }
+            signingConfig = signingConfigs.getByName("release")
         }
     }
 }

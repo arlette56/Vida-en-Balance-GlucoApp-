@@ -1,49 +1,103 @@
 # Vida en Balance (GlucoApp)
 
+**Pequeños hábitos hacen grandes cambios en tu salud.**
+
+Vida en Balance es una app Android hecha en Flutter para personas que viven con diabetes y quienes las acompañan. Permite registrar la glucosa, llevar el control de medicamentos y tomas, recibir recordatorios y consultar recomendaciones de alimentación.
+
 <p align="center">
-  <img src="vida_en_balance/screenshots/01b-bienvenida.png" width="220" alt="01b-bienvenida">
   <img src="vida_en_balance/screenshots/01-splash.png" width="220" alt="01-splash">
-  <img src="vida_en_balance/screenshots/02b-login-validacion.png" width="220" alt="02b-login-validacion">
-  <img src="vida_en_balance/screenshots/02-login.png" width="220" alt="02-login">
-  <img src="vida_en_balance/screenshots/03b-registro-datos.png" width="220" alt="03b-registro-datos">
-  <img src="vida_en_balance/screenshots/03c-registro-datos-2.png" width="220" alt="03c-registro-datos-2">
-  <img src="vida_en_balance/screenshots/03d-registro-rol-administrador.png" width="220" alt="03d-registro-rol-administrador">
-  <img src="vida_en_balance/screenshots/03e-registro-rol-operador.png" width="220" alt="03e-registro-rol-operador">
-  <img src="vida_en_balance/screenshots/03g-registro-objetivo-cliente.png" width="220" alt="03g-registro-objetivo-cliente">
-  <img src="vida_en_balance/screenshots/03h-registro-codigo-vinculacion.png" width="220" alt="03h-registro-codigo-vinculacion">
-  <img src="vida_en_balance/screenshots/03-registro.png" width="220" alt="03-registro">
-  <img src="vida_en_balance/screenshots/04b-dashboard-admin-2.png" width="220" alt="04b-dashboard-admin-2">
-  <img src="vida_en_balance/screenshots/04c-dashboard-admin-login.png" width="220" alt="04c-dashboard-admin-login">
-  <img src="vida_en_balance/screenshots/04-dashboard-admin.png" width="220" alt="04-dashboard-admin">
-  <img src="vida_en_balance/screenshots/05b-dashboard-cliente-2.png" width="220" alt="05b-dashboard-cliente-2">
-  <img src="vida_en_balance/screenshots/05c-dashboard-cliente-login.png" width="220" alt="05c-dashboard-cliente-login">
   <img src="vida_en_balance/screenshots/05-dashboard-cliente.png" width="220" alt="05-dashboard-cliente">
-  <img src="vida_en_balance/screenshots/05d-dashboard-cliente-nuevo.png" width="220" alt="05d-dashboard-cliente-nuevo">
-  <img src="vida_en_balance/screenshots/06b-dashboard-operador-2.png" width="220" alt="06b-dashboard-operador-2">
-  <img src="vida_en_balance/screenshots/06c-dashboard-operador-login.png" width="220" alt="06c-dashboard-operador-login">
-  <img src="vida_en_balance/screenshots/06-dashboard-operador.png" width="220" alt="06-dashboard-operador">
-  <img src="vida_en_balance/screenshots/07b-lista-alimentacion-cliente.png" width="220" alt="07b-lista-alimentacion-cliente">
   <img src="vida_en_balance/screenshots/07c-lista-recordatorios-cliente.png" width="220" alt="07c-lista-recordatorios-cliente">
   <img src="vida_en_balance/screenshots/07d-lista-medicamentos-operador.png" width="220" alt="07d-lista-medicamentos-operador">
-  <img src="vida_en_balance/screenshots/07e-lista-medicamentos-admin.png" width="220" alt="07e-lista-medicamentos-admin">
-  <img src="vida_en_balance/screenshots/07-lista-principal-cliente.png" width="220" alt="07-lista-principal-cliente">
-  <img src="vida_en_balance/screenshots/08-lista-detalle-cliente.png" width="220" alt="08-lista-detalle-cliente">
-  <img src="vida_en_balance/screenshots/09b-recordatorios-vacio.png" width="220" alt="09b-recordatorios-vacio">
-  <img src="vida_en_balance/screenshots/09c-historial-vacio.png" width="220" alt="09c-historial-vacio">
-  <img src="vida_en_balance/screenshots/09-lista-vacia.png" width="220" alt="09-lista-vacia">
-  <img src="vida_en_balance/screenshots/10b-formulario-medicamento-cliente.png" width="220" alt="10b-formulario-medicamento-cliente">
-  <img src="vida_en_balance/screenshots/10c-formulario-medicamento-cliente-2.png" width="220" alt="10c-formulario-medicamento-cliente-2">
-  <img src="vida_en_balance/screenshots/10d-medicamento-registrado-cliente.png" width="220" alt="10d-medicamento-registrado-cliente">
-  <img src="vida_en_balance/screenshots/10e-formulario-recordatorio-cliente.png" width="220" alt="10e-formulario-recordatorio-cliente">
   <img src="vida_en_balance/screenshots/10-formulario-glucosa-cliente.png" width="220" alt="10-formulario-glucosa-cliente">
-  <img src="vida_en_balance/screenshots/10f-perfil-cliente.png" width="220" alt="10f-perfil-cliente">
-  <img src="vida_en_balance/screenshots/10g-perfil-cliente-2.png" width="220" alt="10g-perfil-cliente-2">
-  <img src="vida_en_balance/screenshots/11-formulario-perfil-operador.png" width="220" alt="11-formulario-perfil-operador">
-  <img src="vida_en_balance/screenshots/12-formulario-perfil-admin.png" width="220" alt="12-formulario-perfil-admin">
-  <img src="vida_en_balance/screenshots/14-navegacion.png" width="220" alt="14-navegacion">
-  <img src="vida_en_balance/screenshots/15-motivacion-cliente.png" width="220" alt="15-motivacion-cliente">
   <img src="vida_en_balance/screenshots/16-ajustes-cliente.png" width="220" alt="16-ajustes-cliente">
-  <img src="vida_en_balance/screenshots/16b-ajustes-cliente-2.png" width="220" alt="16b-ajustes-cliente-2">
-  <img src="vida_en_balance/screenshots/16c-ajustes-operador.png" width="220" alt="16c-ajustes-operador">
-  <img src="vida_en_balance/screenshots/16d-ajustes-admin.png" width="220" alt="16d-ajustes-admin">
 </p>
+
+## Funciones
+
+- **Registro de glucosa** por momento del día, con historial y rango objetivo configurable.
+- **Medicamentos y tomas**: alta de medicamentos y registro de cada toma.
+- **Recordatorios** con notificaciones locales (medicamento, glucosa, citas). La notificación solo muestra el tipo de recordatorio, nunca datos de salud.
+- **Alimentación**: catálogo de alimentos y recomendaciones.
+- **Tres roles**: *Cliente* (lleva su propio control), *Operador* (acompaña y registra) y *Administrador* (supervisa y administra medicamentos). El cliente comparte un código para vincular a quien lo acompaña.
+- **Accesibilidad**: texto grande, lectura en voz alta y botón de emergencia que abre el marcador del teléfono.
+
+## Descarga e instalación
+
+La app se distribuye por **GitHub Releases**:
+
+**https://github.com/arlette56/vida_en_balance-GlucoApp-actualizado--3-/releases/latest**
+
+1. En el teléfono Android (7.0 o más nuevo), abre el enlace y descarga `VidaEnBalance-v1.0.0.apk`.
+2. Abre el archivo. Android pedirá permitir la instalación desde el navegador o el administrador de archivos que usaste; acéptalo solo para este archivo.
+3. Instala, abre la app y crea una cuenta.
+
+### Verificar que el APK es el original
+
+Cada versión publica la huella **SHA-256** del archivo y del certificado de firma. Si alguien modificara el APK, el hash dejaría de coincidir.
+
+```bash
+# Windows (PowerShell)
+certutil -hashfile VidaEnBalance-v1.0.0.apk SHA256
+# Mac / Linux
+shasum -a 256 VidaEnBalance-v1.0.0.apk
+# Certificado de firma (apksigner viene en Android SDK / build-tools)
+apksigner verify --print-certs VidaEnBalance-v1.0.0.apk
+```
+
+## Ficha técnica
+
+| Campo | Valor |
+| --- | --- |
+| Nombre | Vida en Balance |
+| Paquete (applicationId) | `com.vidaenbalance.glucoapp` |
+| Versión | 1.0.0 (build 1) |
+| Android mínimo | 7.0 Nougat (API 24) |
+| compileSdk | 36 |
+| Tipo de build | Release, firmado con keystore propio |
+| Backend | Supabase (Auth + PostgreSQL con RLS) |
+
+## Permisos
+
+| Permiso | Para qué se usa |
+| --- | --- |
+| `INTERNET` | Iniciar sesión y guardar los datos en Supabase |
+| `POST_NOTIFICATIONS` | Mostrar los recordatorios (Android 13+ lo pide al usuario) |
+| `RECEIVE_BOOT_COMPLETED` | Volver a programar los recordatorios al reiniciar el teléfono |
+| `SCHEDULE_EXACT_ALARM` | Avisar a la hora exacta de una toma; si no se concede, se usan avisos aproximados |
+
+La app no pide ubicación, cámara, contactos, SMS, llamadas ni accesibilidad.
+
+## Privacidad
+
+- Los datos (perfil, glucosa, medicamentos, recordatorios y alimentación) se guardan en Supabase y cada tabla tiene seguridad por filas (RLS): cada cuenta solo ve sus datos y los de los clientes que la vincularon.
+- La app no muestra publicidad ni comparte datos con terceros.
+- El código solo incluye la llave **pública** de Supabase; ninguna llave secreta, contraseña ni keystore está en el repositorio.
+
+## Compilar desde el código
+
+Requisitos: Flutter 3.38 o más nuevo y Android SDK (se instala con Android Studio).
+
+```bash
+cd vida_en_balance
+flutter pub get
+flutter run                     # modo debug en un teléfono o emulador
+```
+
+Para una versión **release** firmada:
+
+1. Crea un keystore:
+   `keytool -genkey -v -keystore glucoapp-release.jks -keyalg RSA -keysize 2048 -validity 10000 -alias glucoapp`
+2. Copia `android/key.properties.example` como `android/key.properties` y llena tus datos.
+3. `flutter build apk --release` → `build/app/outputs/flutter-apk/app-release.apk`
+
+`key.properties` y los archivos `*.jks` están en `.gitignore` y **nunca** se suben al repositorio.
+
+La base de datos se crea con `vida_en_balance/supabase/esquema.sql` (instrucciones en `vida_en_balance/GUIA_SUPABASE_Y_NOTIFICACIONES.md`).
+
+## Equipo
+
+- Ivon Mnserrat Martinez Perales
+- Arlette Christialy Campos Navarrete
+
+Universidad Tecnológica del Norte de Guanajuato · Desarrollo de Aplicaciones Móviles · Unidad IV

@@ -1,0 +1,7 @@
+# Copia este archivo como "key.properties" (en esta misma carpeta android/) y llena tus datos.
+# key.properties NO se sube a GitHub (está en .gitignore).
+storePassword=TU_CONTRASEÑA
+keyPassword=TU_CONTRASEÑA
+keyAlias=glucoapp
+# Windows: usa diagonales normales, ej. C:/Users/Marco/glucoapp-release.jks
+storeFile=/ruta/completa/a/glucoapp-release.jks
