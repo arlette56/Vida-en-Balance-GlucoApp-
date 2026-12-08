@@ -6,18 +6,18 @@ Vida en Balance es una app Android hecha en Flutter para personas que viven con 
 
 <table align="center">
   <tr>
-    <td align="center"><img src="vida_en_balance/screenshots/readme/01-splash.jpg" width="160" alt="Inicio de la app"><br><sub>Inicio de la app</sub></td>
-    <td align="center"><img src="vida_en_balance/screenshots/readme/02-bienvenida.jpg" width="160" alt="Bienvenida"><br><sub>Bienvenida</sub></td>
-    <td align="center"><img src="vida_en_balance/screenshots/readme/03-login.jpg" width="160" alt="Iniciar sesión"><br><sub>Iniciar sesión</sub></td>
-    <td align="center"><img src="vida_en_balance/screenshots/readme/04-inicio.jpg" width="160" alt="Pantalla principal"><br><sub>Pantalla principal</sub></td>
-    <td align="center"><img src="vida_en_balance/screenshots/readme/05-registrar-glucosa.jpg" width="160" alt="Registrar glucosa"><br><sub>Registrar glucosa</sub></td>
+    <td align="center"><img src="vida_en_balance/screenshots/01-splash.jpg" width="160" alt="Inicio de la app"><br><sub>Inicio de la app</sub></td>
+    <td align="center"><img src="vida_en_balance/screenshots/02-bienvenida.jpg" width="160" alt="Bienvenida"><br><sub>Bienvenida</sub></td>
+    <td align="center"><img src="vida_en_balance/screenshots/03-login.jpg" width="160" alt="Iniciar sesión"><br><sub>Iniciar sesión</sub></td>
+    <td align="center"><img src="vida_en_balance/screenshots/04-inicio.jpg" width="160" alt="Pantalla principal"><br><sub>Pantalla principal</sub></td>
+    <td align="center"><img src="vida_en_balance/screenshots/05-registrar-glucosa.jpg" width="160" alt="Registrar glucosa"><br><sub>Registrar glucosa</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="vida_en_balance/screenshots/readme/06-historial.jpg" width="160" alt="Historial"><br><sub>Historial</sub></td>
-    <td align="center"><img src="vida_en_balance/screenshots/readme/07-recordatorios.jpg" width="160" alt="Recordatorios"><br><sub>Recordatorios</sub></td>
-    <td align="center"><img src="vida_en_balance/screenshots/readme/08-alimentacion.jpg" width="160" alt="Alimentación"><br><sub>Alimentación</sub></td>
-    <td align="center"><img src="vida_en_balance/screenshots/readme/09-motivacion.jpg" width="160" alt="Motivación"><br><sub>Motivación</sub></td>
-    <td align="center"><img src="vida_en_balance/screenshots/readme/10-ajustes.jpg" width="160" alt="Ajustes"><br><sub>Ajustes</sub></td>
+    <td align="center"><img src="vida_en_balance/screenshots/06-historial.jpg" width="160" alt="Historial"><br><sub>Historial</sub></td>
+    <td align="center"><img src="vida_en_balance/screenshots/07-recordatorios.jpg" width="160" alt="Recordatorios"><br><sub>Recordatorios</sub></td>
+    <td align="center"><img src="vida_en_balance/screenshots/08-alimentacion.jpg" width="160" alt="Alimentación"><br><sub>Alimentación</sub></td>
+    <td align="center"><img src="vida_en_balance/screenshots/09-motivacion.jpg" width="160" alt="Motivación"><br><sub>Motivación</sub></td>
+    <td align="center"><img src="vida_en_balance/screenshots/10-ajustes.jpg" width="160" alt="Ajustes"><br><sub>Ajustes</sub></td>
   </tr>
 </table>
 
