@@ -24,11 +24,14 @@ Vida en Balance es una app Android hecha en Flutter para personas que viven con 
 
 ## Descarga e instalación
 
-La app se distribuye por **GitHub Releases**:
+La app se distribuye en dos lugares, con el mismo APK firmado:
 
-**https://github.com/arlette56/vida_en_balance-GlucoApp-actualizado--3-/releases/latest**
+| Plataforma | Enlace |
+| --- | --- |
+| **itch.io** | **https://arlette-christialy.itch.io/vida-en-balance** |
+| **GitHub Releases** | **https://github.com/arlette56/vida_en_balance-GlucoApp-actualizado--3-/releases/latest** |
 
-1. En el teléfono Android (7.0 o más nuevo), abre el enlace y descarga `VidaEnBalance-v1.0.0.apk`.
+1. En el teléfono Android (7.0 o más nuevo), abre cualquiera de los dos enlaces y descarga `VidaEnBalance-v1.0.0.apk`.
 2. Abre el archivo. Android pedirá permitir la instalación desde el navegador o el administrador de archivos que usaste; acéptalo solo para este archivo.
 3. Instala, abre la app y crea una cuenta.
 
@@ -44,6 +47,11 @@ shasum -a 256 VidaEnBalance-v1.0.0.apk
 # Certificado de firma (apksigner viene en Android SDK / build-tools)
 apksigner verify --print-certs VidaEnBalance-v1.0.0.apk
 ```
+
+Huellas de la versión 1.0.0 (iguales en itch.io y en GitHub):
+
+- **SHA-256 del APK:** `b8f7ebd104c7a227f3e805310a03c8bfb61040301184196ba76f458784ad227b`
+- **SHA-256 del certificado de firma:** `66:D7:41:FE:B3:E9:75:D5:C1:71:44:E2:42:75:DC:AC:33:06:FA:E7:AE:87:E9:9F:17:26:C3:23:8E:38:65:57`
 
 ## Ficha técnica
 
@@ -97,7 +105,7 @@ La base de datos se crea con `vida_en_balance/supabase/esquema.sql` (instruccion
 
 ## Equipo
 
-- Ivon Mnserrat Martinez Perales
+- Ivon Monserrat Martínez Perales
 - Arlette Christialy Campos Navarrete
 
 Universidad Tecnológica del Norte de Guanajuato · Desarrollo de Aplicaciones Móviles · Unidad IV
